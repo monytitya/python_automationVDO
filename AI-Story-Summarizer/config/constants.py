@@ -12,6 +12,7 @@ class ContentType(str, Enum):
     STORY = "Story"
     DRAMA = "Drama"
     YOUTUBE = "YouTube"
+    VIDEO = "Video File"
     PDF = "PDF"
     DOCX = "Word Document"
     TXT = "Text File"
@@ -98,12 +99,23 @@ SIDEBAR_ITEMS = [
 
 # ── Accepted file extensions ──────────────────────────────────────────────────
 SUPPORTED_EXTENSIONS = {
-    "pdf": ContentType.PDF,
+    # Documents
+    "pdf":  ContentType.PDF,
     "docx": ContentType.DOCX,
-    "doc": ContentType.DOCX,
-    "txt": ContentType.TXT,
-    "md": ContentType.TXT,
+    "doc":  ContentType.DOCX,
+    "txt":  ContentType.TXT,
+    "md":   ContentType.TXT,
     "json": ContentType.TXT,
+    # Video
+    "mp4":  ContentType.VIDEO,
+    "mkv":  ContentType.VIDEO,
+    "avi":  ContentType.VIDEO,
+    "mov":  ContentType.VIDEO,
+    "webm": ContentType.VIDEO,
+    "flv":  ContentType.VIDEO,
+    "wmv":  ContentType.VIDEO,
+    "m4v":  ContentType.VIDEO,
+    "3gp":  ContentType.VIDEO,
 }
 
 # ── Export formats ────────────────────────────────────────────────────────────
